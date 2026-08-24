@@ -1,0 +1,31 @@
+# Generated media — large, regenerable, not for version control.
+# Curated keepers get copied into characters/<name>/refs/ or assets/refs/, which ARE tracked.
+assets/generated/
+assets/clips/
+assets/stills/
+assets/audio/
+out/
+
+# ...but keep the master reference images and folder READMEs
+!assets/refs/
+!**/README.md
+!**/.gitkeep
+
+# gflow state / output
+*-state.json
+*-handoff.json
+.gflow/
+
+# Vendored tool — track the pin in tools/README.md, not the source
+tools/gflow-cli/
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.local

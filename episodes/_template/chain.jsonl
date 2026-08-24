@@ -1,0 +1,3 @@
+{"prompt": "<STYLE_PREFIX> @<CHARACTER> <action>, <framing>, <camera>, <location>, <lighting>, <STYLE_SUFFIX>"}
+{"prompt": "<continuation action only — this link is seeded by the last frame of the one above, so do NOT re-describe the scene>"}
+{"prompt": "<continuation action only>"}

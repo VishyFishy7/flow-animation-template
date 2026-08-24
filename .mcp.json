@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "gflow": {
+      "command": "<ABSOLUTE_PATH_TO_GFLOW_BIN>",
+      "args": ["mcp", "run"],
+      "env": {
+        "GFLOW_CLI_PROFILE": "<GFLOW_PROFILE>",
+        "GFLOW_CLI_OUTPUT_DIR": "<ABSOLUTE_PATH_TO_THIS_REPO>/assets/generated",
+        "GFLOW_CLI_HEADLESS": "false"
+      }
+    }
+  }
+}

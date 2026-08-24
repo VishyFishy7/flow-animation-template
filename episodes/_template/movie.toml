@@ -1,0 +1,48 @@
+title = "<ID> — <Title>"
+project = "<SERIES_NAME>"
+
+# ---------------------------------------------------------------------------
+# STYLE — copied VERBATIM from bible/style-guide.md §2. Do not paraphrase.
+# Applied automatically to every scene below. This is Lock 2.
+# ---------------------------------------------------------------------------
+[style]
+look = "2D hand-drawn adult animation"
+mood = "melancholy, deadpan, grimy"
+prefix = "2D hand-drawn adult animation still, thick uniform black ink outlines, flat cel shading with soft airbrushed gradients and heavy ambient occlusion,"
+suffix = "muted desaturated palette of olive, mustard, rust and teal, grimy lived-in sci-fi shanty world, subtle film grain, cinematic composition, no on-screen text."
+negative = "text, watermark, logo, subtitles, captions, 3D render, CGI, photorealistic, anime, glossy plastic, bright saturated colors, neon pink, clean and new surfaces, extra fingers, deformed face, changed outfit, different hat"
+
+# Night interior — the back room
+[style.variants.night]
+suffix = "lit only by an old CRT television and a shaft of cold teal moonlight through a curtained window, deep shadows, dust in the light, muted desaturated palette, subtle film grain, no on-screen text."
+
+# Day exterior — the bazaar
+[style.variants.bazaar]
+suffix = "flat sickly green-yellow overcast daylight, no blue sky, mud and rubble, tangled cables overhead, muted desaturated palette, subtle film grain, no on-screen text."
+
+# ---------------------------------------------------------------------------
+# CAST — must match the Flow Character entity names exactly.
+# ---------------------------------------------------------------------------
+[[characters]]
+name = "<CHARACTER>"
+identity = "text"
+voice = "<LOCKED_VOICE>"    # from characters/<character>/character-sheet.md §4
+
+# ---------------------------------------------------------------------------
+# SCENES — one action each, ~8s each.
+# ---------------------------------------------------------------------------
+[[scenes]]
+id = "shot_01"
+action = "<one specific action, no 'then'>"
+framing = "wide"
+duration = 8
+characters = ["<CHARACTER>"]
+style_variant = "night"
+
+[[scenes]]
+id = "shot_02"
+action = "<one specific action>"
+framing = "medium"
+duration = 8
+characters = ["<CHARACTER>"]
+style_variant = "night"
